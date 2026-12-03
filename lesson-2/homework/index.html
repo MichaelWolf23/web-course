@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путеводитель по Японии</title>
+</head>
+
+<body id="top">
+  <!-- Шапка -->
+  <header class="header">
+    <h1 class="header__title">Путеводитель по Японии</h1>
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="#cities">Города</a></li>
+        <li class="nav__item"><a class="nav__link" href="#cuisine">Кухня</a></li>
+        <li class="nav__item"><a class="nav__link" href="#dictionary">Словарь</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Секция: Города -->
+    <section id="cities" class="cities">
+      <h2 class="cities__title">Города Японии</h2>
+      <ul class="cities__list">
+        <li class="cities__item">
+          Токио
+          <ul class="cities__sublist">
+            <li class="cities__subitem">Токийская башня</li>
+            <li class="cities__subitem">Храм Сэнсо-дзи</li>
+            <li class="cities__subitem">Район Сибуя</li>
+          </ul>
+        </li>
+        <li class="cities__item">
+          Киото
+          <ul class="cities__sublist">
+            <li class="cities__subitem">Золотой павильон</li>
+            <li class="cities__subitem">Бамбуковая роща Арасияма</li>
+          </ul>
+        </li>
+        <li class="cities__item">Осака</li>
+      </ul>
+      <img class="cities__image" src="./images/tokyo.jpg" alt="Токийская башня" width="400" height="300"
+        title="Столица Японии">
+      <img class="cities__image" src="https://example.com/kyoto.jpg" alt="Киото весной">
+    </section>
+
+    <!-- Секция: Кухня -->
+    <section id="cuisine" class="cuisine">
+      <h2 class="cuisine__title">Традиционная кухня</h2>
+      <ol class="cuisine__list" type="1">
+        <li class="cuisine__item">Суп мисо</li>
+        <li class="cuisine__item">Сашими</li>
+        <li class="cuisine__item">Рамэн</li>
+        <li class="cuisine__item">Тэмпура</li>
+        <li class="cuisine__item">Моти</li>
+      </ol>
+      <ol class="cuisine__list cuisine__list_reversed" reversed start="5">
+        <li class="cuisine__item">Моти</li>
+        <li class="cuisine__item">Тэмпура</li>
+        <li class="cuisine__item">Рамэн</li>
+        <li class="cuisine__item">Сашими</li>
+        <li class="cuisine__item">Суп мисо</li>
+      </ol>
+      <p class="cuisine__links">
+        <a class="cuisine__link" href="https://ru.wikipedia.org/wiki/Японская_кухня" target="_blank"
+          rel="noopener noreferrer" title="Подробнее о японской кухне">Японская кухня в Википедии</a> |
+        <a class="cuisine__link" href="./pages/recipes.html">Рецепты</a> |
+        <a class="cuisine__link" href="tel:+79111234567">Позвонить гиду</a> |
+        <a class="cuisine__link" href="mailto:info@japan-tour.com">Написать нам</a>
+      </p>
+    </section>
+
+    <!-- Секция: Словарь -->
+    <section id="dictionary" class="dictionary">
+      <h2 class="dictionary__title">Японский словарь</h2>
+      <dl class="dictionary__list">
+        <dt class="dictionary__term">Konnichiwa</dt>
+        <dd class="dictionary__definition">здравствуйте</dd>
+        <dt class="dictionary__term">Arigatou</dt>
+        <dd class="dictionary__definition">спасибо</dd>
+        <dt class="dictionary__term">Sumimasen</dt>
+        <dd class="dictionary__definition">извините</dd>
+        <dt class="dictionary__term">Sushi</dt>
+        <dd class="dictionary__definition">
+          суши
+          <ul class="dictionary__sublist">
+            <li class="dictionary__subitem">Нигири</li>
+            <li class="dictionary__subitem">Маки</li>
+          </ul>
+        </dd>
+        <dt class="dictionary__term">Sakura</dt>
+        <dd class="dictionary__definition">сакура</dd>
+      </dl>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <a class="footer__link" href="#top">Наверх</a>
+    <a class="footer__link" href="./files/menu.pdf" download>Скачать меню</a>
+  </footer>
+</body>
+
+</html>
