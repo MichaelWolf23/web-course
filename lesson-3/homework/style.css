@@ -1,0 +1,62 @@
+body {
+  color: #222;
+  font-size: 16px;
+  /* Roboto подключён через Google Fonts, Arial — запасной шрифт */
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+#header {
+  background-color: lightyellow;
+}
+
+.title {
+  color: darkmagenta;
+  font-size: 34px;
+}
+
+.nav__link {
+  color: seagreen;
+  font-size: 18px;
+}
+
+.section__title {
+  color: darkblue;
+  font-size: 26px;
+}
+
+.about .text {
+  font-size: 18px;
+}
+
+.text_highlight {
+  color: crimson;
+}
+
+.about .text_special {
+  color: orange;
+  font-size: 20px;
+}
+
+.articles li {
+  color: teal;
+  font-size: 18px;
+}
+
+.footer__text {
+  color: dimgray;
+  font-size: 14px;
+}
+
+/* Демонстрация каскадности */
+.text {
+  color: blue;
+}
+
+.text {
+  color: green;
+}
+
+/* Переопределение цвета */
+.text {
+  color: black !important;
+}
