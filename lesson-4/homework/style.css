@@ -1,0 +1,78 @@
+/* Блочная модель */
+
+body {
+  padding: 40px;
+  font-family: "Georgia", serif;
+  background-color: #fafafa;
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+}
+
+.card {
+  width: 320px;
+  padding: 25px;
+  margin: 0 auto;
+  border: 3px solid #444;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.card__title {
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: darkblue;
+}
+
+.card__text {
+  margin-bottom: 18px;
+  font-size: 15px;
+  color: #666;
+}
+
+.card__price {
+  margin-bottom: 22px;
+  font-size: 19px;
+  color: darkred;
+  font-weight: bold;
+}
+
+.card__button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: darkgreen;
+  color: white;
+  font-size: 15px;
+}
+
+/* Индивидуальные стили карточек */
+
+.card_dark {
+  background-color: #2b2b2b;
+  color: white;
+}
+
+.card_dark .card__title {
+  color: white;
+}
+
+.card_accent {
+  border: 4px dotted darkred;
+  border-radius: 40% 8px 40% 8px;
+}
+
+/* Фон */
+
+.card_image {
+  background-image: url("./images/book.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+  min-height: 320px;
+  background-origin: border-box;
+  background-clip: padding-box;
+}
