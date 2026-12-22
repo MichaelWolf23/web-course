@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap">
+
+  <title>Sony WH-1000XM5 — volt.</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__main container">
+      <a class="header__logo" href="./index.html">
+        volt<span>.</span>
+      </a>
+
+      <a class="header__catalog button button--primary" href="./catalog.html">
+        <span class="icon icon--layout-grid" aria-hidden="true"></span>
+        Каталог
+      </a>
+
+      <div class="header__search">
+        <span class="icon icon--search" aria-hidden="true"></span>
+
+        <input class="input" type="search" placeholder="Поиск товаров" aria-label="Поиск товаров">
+      </div>
+
+      <a class="header__cart button" href="./cart.html">
+        <span class="icon icon--shopping-cart" aria-hidden="true"></span>
+        Корзина
+      </a>
+    </div>
+
+    <nav class="header__nav" aria-label="Категории товаров">
+      <div class="header__categories container">
+        <a href="./catalog.html">Смартфоны</a>
+        <a href="./catalog.html">Ноутбуки</a>
+        <a href="./catalog.html">Наушники</a>
+        <a href="./catalog.html">Умные часы</a>
+        <a href="./catalog.html">Аксессуары</a>
+        <a class="header__sale" href="./catalog.html">Акции</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="product container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="./index.html">Главная</a>
+      <span class="icon icon--chevron-right" aria-hidden="true"></span>
+      <a href="./catalog.html">Каталог</a>
+      <span class="icon icon--chevron-right" aria-hidden="true"></span>
+      <span>Sony WH-1000XM5</span>
+    </nav>
+
+    <div class="product__layout">
+      <div class="product__image">
+        <img src="./images/headphones.webp" alt="Sony WH-1000XM5">
+      </div>
+
+      <div class="product__info">
+        <span class="product__category">Наушники</span>
+
+        <h1 class="product__title">Sony WH-1000XM5</h1>
+
+        <p class="product__description">
+          Беспроводные наушники с активным шумоподавлением,
+          чистым объёмным звуком и длительным временем работы.
+        </p>
+
+        <span class="product__availability">В наличии</span>
+
+        <div class="product__purchase">
+          <span class="product__price">29 990 ₽</span>
+
+          <a class="product__button button button--primary" href="./cart.html">
+            <span class="icon icon--shopping-cart" aria-hidden="true"></span>
+            В корзину
+          </a>
+        </div>
+
+        <div class="product__benefits">
+          <div>
+            <span class="icon icon--truck" aria-hidden="true"></span>
+            <span>Доставка по России</span>
+          </div>
+
+          <div>
+            <span class="icon icon--shield-check" aria-hidden="true"></span>
+            <span>Гарантия 12 месяцев</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="specifications">
+      <h2 class="specifications__title">Характеристики</h2>
+
+      <dl class="specifications__list">
+        <div>
+          <dt>Производитель</dt>
+          <dd>Sony</dd>
+        </div>
+
+        <div>
+          <dt>Модель</dt>
+          <dd>WH-1000XM5</dd>
+        </div>
+
+        <div>
+          <dt>Тип наушников</dt>
+          <dd>Полноразмерные</dd>
+        </div>
+
+        <div>
+          <dt>Тип подключения</dt>
+          <dd>Беспроводное</dd>
+        </div>
+
+        <div>
+          <dt>Bluetooth</dt>
+          <dd>5.2</dd>
+        </div>
+
+        <div>
+          <dt>Время работы</dt>
+          <dd>До 30 часов с шумоподавлением</dd>
+        </div>
+
+        <div>
+          <dt>Шумоподавление</dt>
+          <dd>Активное</dd>
+        </div>
+
+        <div>
+          <dt>Разъём зарядки</dt>
+          <dd>USB-C</dd>
+        </div>
+
+        <div>
+          <dt>Вес</dt>
+          <dd>250 г</dd>
+        </div>
+
+        <div>
+          <dt>Цвет</dt>
+          <dd>Чёрный</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a class="footer__logo" href="./index.html">
+            volt<span>.</span>
+          </a>
+
+          <p>Современная электроника для повседневной жизни.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Каталог">
+          <h3>Каталог</h3>
+
+          <a href="./catalog.html">Смартфоны</a>
+          <a href="./catalog.html">Ноутбуки</a>
+          <a href="./catalog.html">Наушники</a>
+          <a href="./catalog.html">Умные часы</a>
+          <a href="./catalog.html">Аксессуары</a>
+        </nav>
+
+        <nav class="footer__nav" aria-label="Покупателям">
+          <h3>Покупателям</h3>
+
+          <a href="./index.html">Главная</a>
+          <a href="./catalog.html">Каталог</a>
+          <a href="./cart.html">Корзина</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026. volt.</span>
+        <span>Учебный проект</span>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

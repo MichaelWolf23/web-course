@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap">
+
+  <title>Корзина — volt.</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__main container">
+      <a class="header__logo" href="./index.html">
+        volt<span>.</span>
+      </a>
+
+      <a class="header__catalog button button--primary" href="./catalog.html">
+        <span class="icon icon--layout-grid" aria-hidden="true"></span>
+        Каталог
+      </a>
+
+      <div class="header__search">
+        <span class="icon icon--search" aria-hidden="true"></span>
+
+        <input class="input" type="search" placeholder="Поиск товаров" aria-label="Поиск товаров">
+      </div>
+
+      <a class="header__cart button" href="./cart.html" aria-current="page">
+        <span class="icon icon--shopping-cart" aria-hidden="true"></span>
+        Корзина
+      </a>
+    </div>
+
+    <nav class="header__nav" aria-label="Категории товаров">
+      <div class="header__categories container">
+        <a href="./catalog.html">Смартфоны</a>
+        <a href="./catalog.html">Ноутбуки</a>
+        <a href="./catalog.html">Наушники</a>
+        <a href="./catalog.html">Умные часы</a>
+        <a href="./catalog.html">Аксессуары</a>
+        <a class="header__sale" href="./catalog.html">Акции</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="cart container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="./index.html">Главная</a>
+      <span class="icon icon--chevron-right" aria-hidden="true"></span>
+      <span>Корзина</span>
+    </nav>
+
+    <h1 class="cart__title">Корзина</h1>
+
+    <div class="cart__layout">
+      <div class="cart__content">
+        <div class="cart__items">
+          <article class="cart-item">
+            <a class="cart-item__image" href="./product.html">
+              <img src="./images/headphones.webp" alt="Sony WH-1000XM5">
+            </a>
+
+            <div class="cart-item__info">
+              <span class="cart-item__category">Наушники</span>
+              <h2 class="cart-item__title">
+                <a href="./product.html">Sony WH-1000XM5</a>
+              </h2>
+            </div>
+
+            <div class="cart-item__quantity">
+              <button type="button" aria-label="Уменьшить количество"><span class="icon icon--minus"
+                  aria-hidden="true"></span></button>
+              <span>1</span>
+              <button type="button" aria-label="Увеличить количество"><span class="icon icon--plus"
+                  aria-hidden="true"></span></button>
+            </div>
+
+            <button class="cart-item__remove" type="button" aria-label="Удалить товар">
+              <span class="icon icon--trash" aria-hidden="true"></span>
+            </button>
+
+            <span class="cart-item__price">29 990 ₽</span>
+          </article>
+
+          <article class="cart-item">
+            <div class="cart-item__image">
+              <img src="./images/mouse.webp" alt="Logitech MX Master 3S">
+            </div>
+
+            <div class="cart-item__info">
+              <span class="cart-item__category">Аксессуары</span>
+              <h2 class="cart-item__title">Logitech MX Master 3S</h2>
+            </div>
+
+            <div class="cart-item__quantity">
+              <button type="button" aria-label="Уменьшить количество"><span class="icon icon--minus"
+                  aria-hidden="true"></span></button>
+              <span>1</span>
+              <button type="button" aria-label="Увеличить количество"><span class="icon icon--plus"
+                  aria-hidden="true"></span></button>
+            </div>
+
+            <button class="cart-item__remove" type="button" aria-label="Удалить товар">
+              <span class="icon icon--trash" aria-hidden="true"></span>
+            </button>
+
+            <span class="cart-item__price">9 990 ₽</span>
+          </article>
+        </div>
+
+        <a class="cart__back" href="./catalog.html">
+          <span class="icon icon--arrow-left" aria-hidden="true"></span>
+          Продолжить покупки
+        </a>
+      </div>
+
+      <aside class="cart-summary">
+        <h2 class="cart-summary__title">Ваш заказ</h2>
+
+        <div class="cart-summary__details">
+          <div>
+            <span>Товары, 2 шт.</span>
+            <span>39 980 ₽</span>
+          </div>
+
+          <div>
+            <span>Доставка</span>
+            <span class="cart-summary__delivery">Бесплатно</span>
+          </div>
+        </div>
+
+        <div class="cart-summary__total">
+          <span>Итого</span>
+          <strong>39 980 ₽</strong>
+        </div>
+
+        <button class="cart-summary__button button button--primary" type="button">
+          Оформить заказ
+        </button>
+
+        <p class="cart-summary__note">
+          <span class="icon icon--shield-check" aria-hidden="true"></span>
+          Безопасное оформление заказа
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a class="footer__logo" href="./index.html">
+            volt<span>.</span>
+          </a>
+
+          <p>Современная электроника для повседневной жизни.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Каталог">
+          <h3>Каталог</h3>
+
+          <a href="./catalog.html">Смартфоны</a>
+          <a href="./catalog.html">Ноутбуки</a>
+          <a href="./catalog.html">Наушники</a>
+          <a href="./catalog.html">Умные часы</a>
+          <a href="./catalog.html">Аксессуары</a>
+        </nav>
+
+        <nav class="footer__nav" aria-label="Покупателям">
+          <h3>Покупателям</h3>
+
+          <a href="./index.html">Главная</a>
+          <a href="./catalog.html">Каталог</a>
+          <a href="./cart.html" aria-current="page">Корзина</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026. volt.</span>
+        <span>Учебный проект</span>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
